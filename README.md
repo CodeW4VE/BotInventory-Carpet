@@ -2,17 +2,6 @@
 
 View and edit Carpet bot inventories and ender chests by command or right click, with optional access to real and offline players.
 
-## Installation
-
-Download the jar matching your Minecraft version from [GitHub Releases](https://github.com/CodeW4VE/BotInventory-Carpet/releases) or [Modrinth](https://modrinth.com/mod/botinventory-carpet-w4ve).
-
-| Minecraft | Java | Fabric Loader | Carpet |
-| --- | --- | --- | --- |
-| 26.2 | 25 | 0.19.5 or newer | 26.2 |
-| 26.3 | 25 | 0.19.5 or newer | 26.3 |
-
-Install the jar and [Fabric Carpet](https://modrinth.com/mod/carpet) on the server. Clients need no extra mod. [sgui](https://github.com/Patbox/sgui) is bundled.
-
 ## Features
 
 - Right click a fake player to manage its inventory.
@@ -24,6 +13,17 @@ Install the jar and [Fabric Carpet](https://modrinth.com/mod/carpet) on the serv
 - Changed data on disk invalidates a stale session instead of overwriting it.
 
 Version 1.0.1 fixes offline serialization: player data is saved with Minecraft's player-specific serialization method, preserving edited items across repeated saves.
+
+## Installation
+
+Download the jar matching your Minecraft version from [GitHub Releases](https://github.com/CodeW4VE/BotInventory-Carpet/releases) or [Modrinth](https://modrinth.com/mod/botinventory-carpet-w4ve).
+
+| Minecraft | Java | Fabric Loader | Carpet |
+| --- | --- | --- | --- |
+| 26.2 | 25 | 0.19.5 or newer | 26.2 |
+| 26.3 | 25 | 0.19.5 or newer | 26.3 |
+
+Install the jar and [Fabric Carpet](https://modrinth.com/mod/carpet) on the server. Clients need no extra mod. [sgui](https://github.com/Patbox/sgui) is bundled.
 
 ## Configuration
 
@@ -47,6 +47,8 @@ Values: `true` for everyone, `false` to disable, `ops` for operator level 2 or h
 ```
 
 When updating, stop the server, replace the matching jar and keep the same world, player data and Carpet configuration.
+
+<!-- modrinth:end -->
 
 ## Building
 
