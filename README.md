@@ -1,18 +1,27 @@
-# BotInventory Carpet
+# BotInventory
 
-View and edit Carpet bot inventories and ender chests by command or right click, with optional access to real and offline players.
+[![Release](https://img.shields.io/github/v/release/CodeW4VE/BotInventory-Carpet?label=release)](https://github.com/CodeW4VE/BotInventory-Carpet/releases)
+![Minecraft](https://img.shields.io/badge/minecraft-26.2%20to%2026.3-62B47A)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+A [Fabric Carpet](https://modrinth.com/mod/carpet) addon to view and edit the inventory and ender chest of a fake player, by right click or by command. Real and offline players can be allowed too.
+
+![Right clicking a bot opens its inventory. Shift clicking the chestplate takes it off the bot](docs/img/botinventory.gif)
+
+*Right click a bot to open its inventory, armor and offhand included. Here the chestplate is taken from it.*
 
 ## Features
 
-- Right click a fake player to manage its inventory.
-- `/player <name> view inventory` and `/player <name> view enderchest`.
-- Inventory access includes the 36 main slots, four armor slots and offhand.
-- Optionally edit real players and saved inventories while players are offline.
-- Offline edits save as they change and preserve position, dimension, health and other player data.
-- A second viewer is refused while an offline inventory is open. Login invalidates an offline session; logout closes views of the online inventory.
-- Changed data on disk invalidates a stale session instead of overwriting it.
+- Covers the 36 main slots, the four armor slots and the offhand.
+- Opens with a right click, or with `/player <name> view inventory` and `/player <name> view enderchest`.
+- Also opens the ender chest:
 
-Version 1.0.1 fixes offline serialization: player data is saved with Minecraft's player-specific serialization method, preserving edited items across repeated saves.
+  ![The ender chest of a bot](docs/img/enderchest.jpg)
+
+- Optional access to real players, and to saved inventories while a player is offline.
+- Offline edits are saved as they are made. Position, dimension, health and the rest of the player data are kept.
+- Only one person can have an offline inventory open. The session closes if the player logs in, or if the data on disk changes.
+- Server-side only. Players install nothing.
 
 ## Installation
 
@@ -46,7 +55,7 @@ Values: `true` for everyone, `false` to disable, `ops` for operator level 2 or h
 /carpet setDefault viewOfflinePlayerInventory ops
 ```
 
-When updating, stop the server, replace the matching jar and keep the same world, player data and Carpet configuration.
+To update, stop the server and replace the jar. The world, player data and Carpet configuration stay as they are.
 
 <!-- modrinth:end -->
 
